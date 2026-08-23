@@ -24,7 +24,7 @@
 |------|:----:|--------|------|
 | [MCM/ICM 2026 A题](https://github.com/LanFeng-git/mcm-icm-2026) | S奖 | Python / 卡尔曼滤波 | 锂电池 SOC 估算：安时积分+卡尔曼滤波并行 |
 
-### 🏅 国家级竞赛（国赛 / MathorCup / 电工杯 / 华数杯）
+### 🏅 国家级竞赛（国赛 / MathorCup / 电工杯 / 华数杯 / 天府杯）
 
 | 项目 | 奖项 | 技术栈 | 简介 |
 |------|:----:|--------|------|
@@ -33,6 +33,7 @@
 | [MathorCup 2026 D题](https://github.com/LanFeng-git/mathorcup-d-2026) | - | Python / IGA / BLF | 三维装箱优化：改进遗传算法，NP难组合优化 |
 | [电工杯 2026 B题](https://github.com/LanFeng-git/dian-gong-bei-2026) | 🥉 全国三等奖 | Python / BnB / FPI | 社区养老设施选址与定价优化 |
 | [华数杯 2026 B题](https://github.com/LanFeng-git/huashubei-b-2026) | - | Python / MaxRects / SA | VLSI 布图规划设计，Q4 死区 0% |
+| [天府杯 2026 A题](https://github.com/LanFeng-git/tianfu-a-2026) | - | Python / CRITIC-TOPSIS | 站点健康评估与调度优化（健康公平调度） |
 
 ### 📊 统计建模
 
