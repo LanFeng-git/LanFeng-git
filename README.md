@@ -47,9 +47,15 @@
 |------|--------|------|
 | [MathModelPro](https://github.com/LanFeng-git/MathModelPro) | Python / FastAPI / Vue3 | 数学建模全流程自动化平台，多智能体协作 |
 
+### 🧮 求解器实验
+
+| 项目 | 技术栈 | 简介 |
+|------|--------|------|
+| [COPT / HiGHS 求解器建模与对照](https://github.com/LanFeng-git/copt-mip-comparison) | Python / coptpy / HiGHS | 选址 MIP 与 VLSI 布图 MIP 的建模、求解与对照 |
+
 ## 🛠️ 技术能力
 
-- **运筹优化**：选址优化 · 三维装箱 · 整数规划 · 分支定界 · 遗传算法
+- **运筹优化**：选址优化 · 三维装箱 · 整数规划 · 分支定界 · 遗传算法 · COPT / HiGHS
 - **数学建模**：问题拆解 · 模型选择 · 灵敏度分析 · 多目标权衡
 - **数据分析**：特征工程 · 统计检验 · 可视化（Matplotlib/Seaborn）
 - **编程工具**：Python（Pandas/NumPy） · Git · LaTeX
