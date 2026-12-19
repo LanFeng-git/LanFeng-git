@@ -51,7 +51,7 @@
 
 | 项目 | 技术栈 | 简介 |
 |------|--------|------|
-| [COPT / HiGHS 求解器建模与对照](https://github.com/LanFeng-git/copt-mip-comparison) | Python / coptpy / HiGHS | 选址 MIP 与 VLSI 布图 MIP 的建模、求解与对照 |
+| [COPT / HiGHS 求解器建模与对照](https://github.com/LanFeng-git/copt-mip-comparison) | Python / coptpy / HiGHS | 项目一选址简化 MIP 与 VLSI 布图 MIP 的建模、求解与对照 |
 
 ## 🛠️ 技术能力
 
